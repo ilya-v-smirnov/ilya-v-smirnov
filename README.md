@@ -1,0 +1,56 @@
+# Ilya Smirnov, PhD
+
+**Experimental Scientist | Immunology \& Assay Development | Scientific Computing**
+
+I am a cell biologist and immunologist with experience in monoclonal antibody development, immunoassays, cell-based assays, and quantitative data analysis. Alongside experimental research, I build practical software tools that help scientists analyse data, automate repetitive workflows, and produce reproducible results.
+
+My main interests are **antibody development, assay development, cell biology, and scientific data analysis**. I work primarily with **R/Shiny** and **Python**, combining experimental expertise with statistical modelling and visualisation.
+
+## Selected projects
+
+### [Lab Dilution Planner](https://github.com/ilya-v-smirnov/dilution-maker)
+
+**Bench-ready dilution and solution preparation.** An R/Shiny application that transforms concentrations and volumes into step-by-step laboratory instructions. It supports single- and multi-step dilutions, mass-to-molar conversions using molecular weight, and solution preparation from powders with purity correction.
+
+Designed for practical use at the bench, it accounts for pipette ranges and volume increments, provides warnings for problematic transfers, maintains local reagent/stock databases, and exports recipes to **Word** and **Excel**.
+
+The project includes **300 automated test checks**.
+
+*Focus: laboratory workflow automation · dilution calculations · R/Shiny*
+
+### [Linearity App](https://github.com/ilya-v-smirnov/Linearity-App)
+
+**Quantitative analysis of laboratory assays.** An R/Shiny application for processing data from ELISA, BCA, and Griess assays, with calibration modelling, data checks, visualisation, and reporting.
+
+*Focus: immunoassays · quantitative analysis · R/Shiny*
+
+### [Kinetic MUNANA App](https://github.com/ilya-v-smirnov/Kinetic-MUNANA-App)
+
+**Enzyme kinetics and antibody-function analysis.** An R/Shiny application for kinetic MUNANA experiments, including estimation of initial reaction velocities, Michaelis–Menten parameters (Km and Vmax), confidence intervals, and comparison of experimental groups.
+
+This tool was developed as part of a peer-reviewed study on influenza A neuraminidase and antibody function:
+
+* **Publication:** [Kinetic MUNANA assay reveals functionally relevant antibody epitopes on Influenza A virus neuraminidase](https://doi.org/10.1038/s44298-025-00123-y)
+* **Online app:** [Kinetic MUNANA App](https://angeletti-lab.shinyapps.io/kinetic-munana-app/)
+
+*Focus: enzymology · antibody research · nonlinear regression · R/Shiny*
+
+### [acorn-image](https://github.com/ilya-v-smirnov/acorn-image)
+
+**Microscopy image analysis.** A Python-based tool for cell counting and quantitative analysis of wound-healing assays.
+
+*Focus: image analysis · cell-based assays · Python*
+
+## Expertise
+
+* **Experimental:** monoclonal antibodies, ELISA and related immunoassays, flow cytometry, cell culture, cell-based assay development
+* **Quantitative:** statistical modelling, nonlinear regression, experimental data visualisation, assay data processing
+* **Programming:** R, Shiny, Python, scientific workflow automation
+
+## Research and contact
+
+* [ORCID](https://orcid.org/0000-0002-1341-825X)
+* [GitHub repositories](https://github.com/ilya-v-smirnov?tab=repositories)
+
+*These repositories reflect my personal scientific programming work. Project-specific validation, limitations, and usage instructions are documented in the individual repositories.*
+

@@ -20,7 +20,11 @@ The project includes **300 automated test checks**.
 
 ### [Linearity App](https://github.com/ilya-v-smirnov/Linearity-App)
 
-**Quantitative analysis of laboratory assays.** An R/Shiny application for processing data from ELISA, BCA, and Griess assays, with calibration modelling, data checks, visualisation, and reporting.
+**Standard-curve analysis for microplate assays.** An open-source R/Shiny app that turns plate-reader absorbance into dilution-adjusted concentrations with 95% confidence intervals for ELISA, BCA and Griess assays. It supports editable 96- and 384-well layouts and compares six calibration models, including 4PL and 5PL.
+
+The app checks replicate precision, quality controls and dilution linearity, flags wells outside the quantification range, and exports results to Excel and reports to Word or PDF. Analyses can be saved and reopened with their settings and exclusions.
+
+[View screenshots and try the built-in synthetic IL-6 ELISA example](https://github.com/ilya-v-smirnov/Linearity-App#overview).
 
 *Focus: immunoassays · quantitative analysis · R/Shiny*
 

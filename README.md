@@ -24,7 +24,7 @@ The project includes **300 automated test checks**.
 
 The app checks replicate precision, quality controls and dilution linearity. It flags wells outside the run-specific quantification range, which by default spans the lowest and highest accepted calibrator concentrations in that run. It exports results to Excel and reports to Word or PDF. Analyses can be saved and reopened with their settings and exclusions.
 
-[View screenshots and try the built-in synthetic IL-6 ELISA example](https://github.com/ilya-v-smirnov/Linearity-App#overview).
+[Open the online app](https://isapps.shinyapps.io/Linearity-App/) · [View screenshots and find the built-in IL-6 ELISA example](https://github.com/ilya-v-smirnov/Linearity-App#overview)
 
 *Focus: immunoassays · quantitative analysis · R/Shiny*
 

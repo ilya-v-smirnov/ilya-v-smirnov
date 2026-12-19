@@ -10,11 +10,13 @@ My main interests are **antibody development, assay development, cell biology, a
 
 ### [Lab Dilution Planner](https://github.com/ilya-v-smirnov/dilution-maker)
 
-**Bench-ready dilution and solution preparation.** An R/Shiny application that transforms concentrations and volumes into step-by-step laboratory instructions. It supports single- and multi-step dilutions, mass-to-molar conversions using molecular weight, and solution preparation from powders with purity correction.
+**Dilution planning and solution preparation.** This R/Shiny app generates step-by-step instructions for single and multi-step dilutions. It converts between mass and molar concentrations and accounts for reagent purity when calculating how much powder to weigh.
 
-Designed for practical use at the bench, it accounts for pipette ranges and volume increments, provides warnings for problematic transfers, maintains local reagent/stock databases, and exports recipes to **Word** and **Excel**.
+Users can generate recipes for several concentrations and volumes at once or build a serial dilution from a saved recipe using a fixed factor or a list of target concentrations. The app rounds volumes to the selected pipettes’ increments and checks that each transfer fits the volume available. It also stores stock details locally, totals reagent use across recipes and exports instructions to **Word** and **Excel**.
 
-The project includes **300 automated test checks**.
+The test suite includes **594 automated checks**.
+
+[View screenshots](https://github.com/ilya-v-smirnov/dilution-maker#features) · [See a worked dilution series](https://github.com/ilya-v-smirnov/dilution-maker#dilution-series)
 
 *Focus: laboratory workflow automation · dilution calculations · R/Shiny*
 

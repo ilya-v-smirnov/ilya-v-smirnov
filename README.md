@@ -1,24 +1,12 @@
 # Ilya Smirnov, PhD
 
-**Experimental Scientist | Immunology \& Assay Development | Scientific Computing**
+**PhD immunologist · Immunoassay & antibody assay development · R/Shiny tools for assay data analysis · UK**
 
 I am a cell biologist and immunologist with experience in monoclonal antibody development, immunoassays, cell-based assays, and quantitative data analysis. Alongside experimental research, I build practical software tools that help scientists analyse data, automate repetitive workflows, and produce reproducible results.
 
 My main interests are **antibody development, assay development, cell biology, and scientific data analysis**. I work primarily with **R/Shiny** and **Python**, combining experimental expertise with statistical modelling and visualisation.
 
 ## Selected projects
-
-### [Lab Dilution Planner](https://github.com/ilya-v-smirnov/dilution-maker)
-
-**Dilution planning and solution preparation.** This R/Shiny app generates step-by-step instructions for single and multi-step dilutions. It converts between mass and molar concentrations and accounts for reagent purity when calculating how much powder to weigh.
-
-Users can generate recipes for several concentrations and volumes at once or build a serial dilution from a saved recipe using a fixed factor or a list of target concentrations. The app rounds volumes to the selected pipettes’ increments and checks that each transfer fits the volume available. It also stores stock details locally, totals reagent use across recipes and exports instructions to **Word** and **Excel**.
-
-The test suite includes **594 automated checks**.
-
-[View screenshots](https://github.com/ilya-v-smirnov/dilution-maker#features) · [See a worked dilution series](https://github.com/ilya-v-smirnov/dilution-maker#dilution-series)
-
-*Focus: laboratory workflow automation · dilution calculations · R/Shiny*
 
 ### [Linearity App](https://github.com/ilya-v-smirnov/Linearity-App)
 
@@ -40,6 +28,18 @@ This tool was developed as part of a peer-reviewed study on influenza A neuramin
 * **Online app:** [Kinetic MUNANA App](https://angeletti-lab.shinyapps.io/kinetic-munana-app/)
 
 *Focus: enzymology · antibody research · nonlinear regression · R/Shiny*
+
+### [Lab Dilution Planner](https://github.com/ilya-v-smirnov/dilution-maker)
+
+**Dilution planning and solution preparation.** This R/Shiny app generates step-by-step instructions for single and multi-step dilutions. It converts between mass and molar concentrations and accounts for reagent purity when calculating how much powder to weigh.
+
+Users can generate recipes for several concentrations and volumes at once or build a serial dilution from a saved recipe using a fixed factor or a list of target concentrations. The app rounds volumes to the selected pipettes’ increments and checks that each transfer fits the volume available. It also stores stock details locally, totals reagent use across recipes and exports instructions to **Word** and **Excel**.
+
+The test suite includes **594 automated checks**.
+
+[View screenshots](https://github.com/ilya-v-smirnov/dilution-maker#features) · [See a worked dilution series](https://github.com/ilya-v-smirnov/dilution-maker#dilution-series)
+
+*Focus: laboratory workflow automation · dilution calculations · R/Shiny*
 
 ### [acorn-image](https://github.com/ilya-v-smirnov/acorn-image)
 

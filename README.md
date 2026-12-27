@@ -41,9 +41,13 @@ The test suite includes **594 automated checks**.
 
 *Focus: laboratory workflow automation · dilution calculations · R/Shiny*
 
-### [acorn-image](https://github.com/ilya-v-smirnov/acorn-image)
+### [Acorn Image](https://github.com/ilya-v-smirnov/acorn-image)
 
-**Microscopy image analysis.** A Python-based tool for cell counting and quantitative analysis of wound-healing assays.
+**Microscopy image analysis for cell-based assays.** A Python desktop program that measures wound area and mean width in wound-healing (scratch) assays, counts cells, including cells that touch, and estimates confluence in JPEG micrographs.
+
+Images can be processed one at a time or a whole folder at once with the same settings. The program outlines what it has measured on each image so that the result can be checked, and exports the measurements with the settings used to CSV. I wrote it in 2019 to measure endothelial cell migration and the adhesion of monocytic cells to endothelium, and updated it in 2026 with AI coding assistance. Sample images for all three tasks are included.
+
+[View screenshots and instructions](https://github.com/ilya-v-smirnov/acorn-image#tasks) · [Read about the experiments](https://github.com/ilya-v-smirnov/acorn-image/blob/master/docs/project-summary.md)
 
 *Focus: image analysis · cell-based assays · Python*
 
